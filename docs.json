@@ -5,10 +5,10 @@
       "name": "GitHub Pages",
       "slug": "github_pages",
       "type": "simple",
-      "source_commit": "6dd875c27b0a1262bb71679e979059c80ff8de72",
-      "mtime": 1795812060,
+      "source_commit": "7f37d8b5de2395cfad7b2084d36b798a5a1b2188",
+      "mtime": 1796066253,
       "db_size": 217017,
-      "db_hash": "3e5f58e40e0bd603",
+      "db_hash": "57bae593c3da3b63",
       "links": {
         "home": "https://docs.github.com/en",
         "code": "https://github.com/github/docs"
